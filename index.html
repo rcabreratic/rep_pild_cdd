@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recursos Digitales Docentes - IES Marqués de Comares</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="school-header">
+            <div class="header-content">
+                <img src="img/cropped-logo_header3.png" alt="Logo IES Marqués de Comares" class="header-logo-foreground">
+                <a href="https://forms.gle/G9Ho8yBLENWFqsrz7" target="_blank" rel="noopener noreferrer" class="btn-contribute">
+                    <i class="fas fa-plus-circle"></i> Realizar Aportación
+                </a>
+            </div>
+        </header>
+
+        <div class="app-intro">
+            <h1>Centro de Recursos Digitales Docentes</h1>
+            <p>¡Bienvenido/a! Este espacio ha sido creado para el claustro del IES Marqués de Comares con el objetivo de centralizar y compartir herramientas y aplicaciones web que enriquecen nuestra práctica docente. Explora, filtra y encuentra la píldora digital que necesitas para tu próxima clase. Este es un repositorio vivo que crece con las aportaciones de todos.</p>
+        </div>
+
+        <div class="stats-container">
+            <p id="stats" class="stats"></p>
+        </div>
+
+        <div class="filters-container">
+            <div class="filter-group">
+                <label for="filterTipo">Tipo de recurso</label>
+                <select id="filterTipo"></select>
+            </div>
+            <div class="filter-group">
+                <label for="filterDepto">Departamento</label>
+                <select id="filterDepto"></select>
+            </div>
+            <div class="filter-group">
+                <label for="filterSearch">Buscar Nº o palabra clave</label>
+                <input id="filterSearch" type="text" placeholder="Ej: 15, IA, Moodle">
+            </div>
+            <div class="filter-group">
+                <label for="sortOrder">Ordenar por</label>
+                <select id="sortOrder">
+                    <option value="newest">Más nuevos primero</option>
+                    <option value="oldest">Más antiguos primero</option>
+                    <option value="pill_asc">Nº Píldora (asc)</option>
+                    <option value="pill_desc">Nº Píldora (desc)</option>
+                </select>
+            </div>
+            <div class="filter-group-button">
+                <button id="btnClear">Limpiar filtros</button>
+            </div>
+        </div>
+
+        <div id="spinner" class="spinner-container">
+            <div class="spinner"></div>
+        </div>
+        
+        <div id="cardsGrid" class="grid"></div>
+        <p id="noResults" class="hidden">No se encontraron recursos que coincidan con los filtros.</p>
+
+        <div id="omittedSection" class="omitted-section hidden">
+            <h3>Registros Omitidos por Errores de Validación:</h3>
+            <ul id="omittedList"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,300 @@
+/* General Styles */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 0; /* Ajustado para que la cabecera ocupe todo el ancho */
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden; /* Para contener los bordes redondeados de la cabecera */
+}
+
+/* --- CABECERA CON SUS IMÁGENES --- */
+.school-header {
+    background-image: url('img/cropped-DSCN0785.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 1rem 2rem;
+    position: relative;
+    border-bottom: 2px solid #0056b3;
+}
+
+.school-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.3); /* Capa semitransparente para legibilidad */
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    position: relative; /* Para que el contenido esté sobre la capa semitransparente */
+}
+
+.header-logo-foreground {
+    max-width: 450px; /* Ajustar según sea necesario */
+    height: auto;
+}
+
+.btn-contribute {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1.2rem;
+    background-color: #28a745; /* Verde más brillante */
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.btn-contribute:hover {
+    background-color: #218838;
+}
+
+/* --- NUEVO: ESTILOS PARA TÍTULO Y DESCRIPCIÓN --- */
+.app-intro {
+    text-align: center;
+    padding: 2rem 2.5rem;
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.app-intro h1 {
+    font-size: 2.2rem;
+    color: #2c5282;
+    margin: 0 0 0.75rem 0;
+}
+
+.app-intro p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #4a5568;
+    max-width: 800px;
+    margin: 0 auto; /* Centrar el párrafo si es más estrecho */
+}
+/* --- FIN DE NUEVOS ESTILOS --- */
+
+
+/* Contenedores de estadísticas y filtros con padding */
+.stats-container, .filters-container {
+    padding: 1rem 2rem;
+}
+
+.filters-container {
+    padding-top: 1.5rem;
+}
+
+/* Fin Cabecera */
+
+.stats-container {
+    text-align: center;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.stats {
+    font-size: 1rem;
+    color: #718096;
+    margin-top: 0.5rem;
+}
+
+/* Filters */
+.filters-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    align-items: flex-end;
+}
+
+.filter-group {
+    flex: 1 1 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+.filter-group-button {
+    flex-shrink: 0;
+}
+
+label {
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #4a5568;
+}
+
+select, input[type="text"] {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #cbd5e0;
+    border-radius: 4px;
+    font-size: 1rem;
+    background-color: #fff;
+}
+
+button#btnClear {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #e53e3e;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button#btnClear:hover {
+    background-color: #c53030;
+}
+
+/* Grid & Cards */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    padding: 0 2rem 2rem 2rem;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-top: 5px solid; /* Borde superior para color de tipo */
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.card-icon {
+    font-size: 1.8rem;
+}
+
+.card h4 {
+    margin: 0;
+    color: #2b6cb0;
+    font-size: 1.2rem;
+}
+
+.card p {
+    margin: 0.25rem 0;
+    line-height: 1.5;
+    color: #4a5568;
+}
+
+.card p strong {
+    color: #2d3748;
+}
+
+.card a {
+    margin-top: 1rem;
+    color: #2b6cb0;
+    text-decoration: none;
+    font-weight: 600;
+    align-self: flex-start;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+
+/* Spinner */
+.spinner-container {
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+}
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #e2e8f0;
+    border-top-color: #4299e1;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Utility */
+.hidden {
+    display: none;
+}
+
+/* Omitted Section */
+.omitted-section {
+    margin: 2rem;
+    padding: 1.5rem;
+    background-color: #fff5f5;
+    border: 1px solid #fed7d7;
+    border-radius: 8px;
+}
+
+.omitted-section h3 {
+    color: #c53030;
+    margin-top: 0;
+}
+
+.omitted-section ul {
+    color: #c53030;
+    padding-left: 20px;
+}
+
+/* Responsive adjustments for header */
+@media (max-width: 992px) {
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .header-logo-foreground {
+        max-width: 80%;
+    }
+    .btn-contribute {
+        width: 80%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .app-intro h1 {
+        font-size: 1.8rem;
+    }
+    .app-intro p {
+        font-size: 1rem;
+    }
+    .app-intro {
+        padding: 1.5rem;
+    }
+}
